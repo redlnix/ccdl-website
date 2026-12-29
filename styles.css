@@ -1,5 +1,49 @@
-.test {
-    color: aqua;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: aliceblue;
+body {
+    flex-direction: column;
+    background: #1F6B45;
+
+}
+
+/* SECTIONS */
+
+.Top-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.Left-side, .Right-side {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.Middle-section {
+    display: flex;
+
+}
+
+
+.Bottom-section {
+    
+
+}
+
+
+/* END OF SECTIONS */
+
+.tiktok {
+    width: 2rem;
+    height: 2rem;
+}
+
+.youtube {
+    width: 2rem;
+    height: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: black;
 }
