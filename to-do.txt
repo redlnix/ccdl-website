@@ -1,0 +1,6 @@
+bro fix the stupid christmas tree thing in the icon (on the tab)
+
+finish all html files {
+    about, auth (sign in), Leaderboard (lots of work), list (the thing itself),
+    mobile games (do last), Time Machine??
+}
